@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Mark — Aspiring Virtual Assistant. Lead generation, Facebook Ads, WordPress, Graphic Design, and Virtual Assistant services." />
+  <title>Mark | Virtual Assistant Portfolio</title>
+
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <!-- SVG orb -->
+    <svg class="orb" width="150" height="150" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Loading">
+      <defs>
+        <radialGradient id="g1" cx="35%" cy="35%">
+          <stop offset="0%" stop-color="#ffd39a" stop-opacity="1"/>
+          <stop offset="55%" stop-color="#ff6600" stop-opacity="0.95"/>
+          <stop offset="100%" stop-color="#8c4bff" stop-opacity="0.85"/>
+        </radialGradient>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="4.5" result="coloredBlur"/>
+          <feMerge>
+            <feMergeNode in="coloredBlur"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+      </defs>
+      <g filter="url(#glow)">
+        <circle cx="100" cy="100" r="46" fill="url(#g1)" opacity="0.98"/>
+        <circle cx="120" cy="80" r="28" fill="#5b9bff" opacity="0.12"/>
+        <circle cx="78" cy="120" r="22" fill="#b270ff" opacity="0.12"/>
+      </g>
+      <g>
+        <path id="orbit" d="M100,40 a60,60 0 1,0 0.0001,0" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.4"/>
+        <g id="dots">
+          <circle cx="100" cy="40" r="3" fill="#ffffff" opacity="0.95"></circle>
+          <circle cx="100" cy="40" r="2.2" fill="#ffffff" opacity="0.75" transform="rotate(30 100 100) translate(0 -60)"></circle>
+          <circle cx="100" cy="40" r="2.2" fill="#ffffff" opacity="0.6" transform="rotate(60 100 100) translate(0 -60)"></circle>
+          <circle cx="100" cy="40" r="2.2" fill="#ffffff" opacity="0.45" transform="rotate(90 100 100) translate(0 -60)"></circle>
+          <circle cx="100" cy="40" r="2.2" fill="#ffffff" opacity="0.3" transform="rotate(120 100 100) translate(0 -60)"></circle>
+          <circle cx="100" cy="40" r="2.2" fill="#ffffff" opacity="0.18" transform="rotate(150 100 100) translate(0 -60)"></circle>
+        </g>
+      </g>
+      <ellipse cx="120" cy="75" rx="26" ry="12" fill="rgba(255,255,255,0.06)" />
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <div class="brand">Mark</div>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div id="particles-js" class="particles-bg" aria-hidden="true"></div>
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <p class="hello">Hi there,</p>
+          <h1 class="name">I'm <span class="accent">Mark</span></h1>
+          <p class="tagline">Aspiring Virtual Assistant</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn">About Me</a>
+            <a href="#services" class="btn btn-outline">What I Can Help You With</a>
+          </div>
+          <div class="social">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="avatar-wrap">
+            <img src="images/avatar.png" alt="Mark avatar" class="avatar">
+            <div class="avatar-ring" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-text">I'm Mark — Aspiring Virtual Assistant offering administrative support, lead generation, ads assistance, design, WordPress help, and accurate data entry to grow your business.</p>
+    </section>
+
+    <section id="services" class="section container">
+      <h2 class="section-title">What I Can Help You With?</h2>
+      <p class="section-sub">Services I offer — click “View Certificate” on any card to preview proof of training.</p>
+
+      <div class="services-grid">
+        <article class="service-card fade-in">
+          <i class="fas fa-users service-icon" aria-hidden="true"></i>
+          <h3>Lead Generation</h3>
+          <p>Research, list building, outreach and lead qualification to grow your pipeline.</p>
+          <button class="btn btn-sm cert-btn" data-cert="certs/cert-leadgen.jpg" aria-label="View certificate for Lead Generation">View Certificate</button>
+        </article>
+
+        <article class="service-card fade-in">
+          <i class="fab fa-facebook service-icon" aria-hidden="true"></i>
+          <h3>Facebook Ads</h3>
+          <p>Campaign setup, audience targeting, ad monitoring and basic creative guidance.</p>
+          <button class="btn btn-sm cert-btn" data-cert="certs/cert-fbads.jpg" aria-label="View certificate for Facebook Ads">View Certificate</button>
+        </article>
+
+        <article class="service-card fade-in">
+          <i class="fas fa-clipboard-list service-icon" aria-hidden="true"></i>
+          <h3>General Virtual Assistant</h3>
+          <p>Calendar management, email handling, admin tasks and daily operations support.</p>
+          <button class="btn btn-sm cert-btn" data-cert="certs/cert-va.jpg" aria-label="View certificate for Virtual Assistant">View Certificate</button>
+        </article>
+
+        <article class="service-card fade-in">
+          <i class="fas fa-paint-brush service-icon" aria-hidden="true"></i>
+          <h3>Graphic Design</h3>
+          <p>Social media visuals, thumbnails, and simple branding assets for promotions.</p>
+          <button class="btn btn-sm cert-btn" data-cert="certs/cert-graphic.jpg" aria-label="View certificate for Graphic Design">View Certificate</button>
+        </article>
+
+        <article class="service-card fade-in">
+          <i class="fab fa-wordpress service-icon" aria-hidden="true"></i>
+          <h3>WordPress</h3>
+          <p>Theme tweaks, plugin setup, and content publishing for WordPress sites.</p>
+          <button class="btn btn-sm cert-btn" data-cert="certs/cert-wordpress.jpg" aria-label="View certificate for WordPress">View Certificate</button>
+        </article>
+
+        <article class="service-card fade-in">
+          <i class="fas fa-keyboard service-icon" aria-hidden="true"></i>
+          <h3>Data Entry</h3>
+          <p>Accurate spreadsheet work, CSV imports/exports and data organization.</p>
+          <button class="btn btn-sm cert-btn" data-cert="certs/cert-dataentry.jpg" aria-label="View certificate for Data Entry">View Certificate</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-text">Email me at <a href="mailto:markrommelonde@gmail.com">markrommelonde@gmail.com</a> — I reply quickly and I’m available for freelance work.</p>
+    </section>
+  </main>
+
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+  <div id="certModal" class="cert-modal" aria-hidden="true">
+    <button class="cert-close" aria-label="Close certificate">&times;</button>
+    <img id="certModalImg" class="modal-content" src="" alt="Certificate preview" />
+  </div>
+</body>
+</html>
